@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "videoarchive"
+version = "1.0.0"
+description = "Store arbitrary files in videos that survive lossy re-encoding (YouTube)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "reedsolo>=1.7"]
+
+[project.scripts]
+videoarchive = "videoarchive.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["videoarchive*"]
+
+[tool.setuptools.package-data]
+"videoarchive.gui" = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

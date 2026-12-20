@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="va-token" content="__TOKEN__">
+<title>VideoArchive</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23222'/%3E%3Cpath d='M3 4h2v2H3zM7 4h2v2H7zM11 4h2v2h-2zM5 7h2v2H5zM9 7h2v2H9zM3 10h2v2H3zM11 10h2v2h-2zM7 10h2v2H7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true"></span>VideoArchive</div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="encode" aria-selected="true">Codificar</button>
+    <button role="tab" data-tab="decode" aria-selected="false">Decodificar</button>
+    <button role="tab" data-tab="history" aria-selected="false">Histórico</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ============================ ENCODE ============================ -->
+  <section id="tab-encode" class="tab" role="tabpanel">
+    <div id="enc-form">
+      <h1>Arquivos → vídeo</h1>
+      <p class="lead">Escolha os arquivos. Eles são compactados num .zip e transformados num vídeo que pode ser enviado ao YouTube.</p>
+
+      <div class="drop" id="enc-drop">
+        <p><strong>Arraste arquivos ou pastas para cá</strong></p>
+        <p class="muted">ou</p>
+        <div class="row center">
+          <label class="btn">Escolher arquivos<input type="file" id="enc-files" multiple hidden></label>
+          <label class="btn">Escolher pasta<input type="file" id="enc-folder" webkitdirectory multiple hidden></label>
+        </div>
+      </div>
+
+      <div id="enc-list-wrap" hidden>
+        <div class="list-head">
+          <span id="enc-count"></span>
+          <button class="link" id="enc-clear">limpar</button>
+        </div>
+        <ul class="files" id="enc-list"></ul>
+      </div>
+
+      <div class="field">
+        <label for="enc-zipname">Nome do .zip (fica gravado no vídeo)</label>
+        <input id="enc-zipname" value="arquivos.zip" spellcheck="false">
+      </div>
+      <label class="check"><input type="checkbox" id="enc-compress" checked> Comprimir o zip (fotos e vídeos quase não diminuem; desmarque para ir mais rápido)</label>
+
+      <h2>Perfil</h2>
+      <div class="profiles" id="enc-profiles"></div>
+
+      <div class="actions">
+        <button class="btn primary" id="enc-go" disabled>Compactar e codificar</button>
+        <span class="muted" id="enc-hint">Escolha pelo menos um arquivo.</span>
+      </div>
+    </div>
+
+    <div id="enc-progress" class="panel" hidden></div>
+  </section>
+
+  <!-- ============================ DECODE ============================ -->
+  <section id="tab-decode" class="tab" role="tabpanel" hidden>
+    <div id="dec-form">
+      <h1>Vídeo → arquivos</h1>
+      <p class="lead">Escolha o vídeo baixado do YouTube (ou o próprio vídeo gerado). Os arquivos originais são recuperados e conferidos por SHA-256.</p>
+
+      <div class="drop" id="dec-drop">
+        <p><strong>Arraste o vídeo para cá</strong></p>
+        <p class="muted">ou</p>
+        <div class="row center">
+          <label class="btn">Escolher vídeo<input type="file" id="dec-file" accept="video/*,.mp4,.webm,.mkv,.mov" hidden></label>
+        </div>
+        <p class="picked" id="dec-picked" hidden></p>
+      </div>
+
+      <div class="field">
+        <label for="dec-path">…ou o caminho do vídeo neste computador (evita copiar arquivos grandes)</label>
+        <input id="dec-path" placeholder="/home/…/Downloads/video.mp4" spellcheck="false">
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="dec-go" disabled>Decodificar</button>
+        <span class="muted" id="dec-hint">Escolha um vídeo ou digite um caminho.</span>
+      </div>
+    </div>
+
+    <div id="dec-progress" class="panel" hidden></div>
+  </section>
+
+  <!-- ============================ HISTORY ============================ -->
+  <section id="tab-history" class="tab" role="tabpanel" hidden>
+    <h1>Histórico</h1>
+    <p class="lead">Trabalhos guardados em <code id="workdir"></code>.</p>
+    <div id="history"></div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

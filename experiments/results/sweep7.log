@@ -1,0 +1,10 @@
+1920x1080_c12_b2_h2_n40_o20_crf16_s0     geom-h264-1080         ok=True ber=2.29e-03 byte_er=1.75e-02 cw_fail=48 
+1920x1080_c12_b2_h2_n40_o20_crf16_s0     yt2p-h264-1080         ok=True ber=1.50e-03 byte_er=1.14e-02 cw_fail=28 
+1920x1080_c12_b2_h2_n40_o20_crf16_s0     pad-vp9-720            ok=True ber=1.01e-03 byte_er=8.07e-03 cw_fail=0 
+1920x1080_c12_b2_h2_n40_o20_crf16_s0     yt-h264-1080           ok=True ber=1.78e-04 byte_er=1.36e-03 cw_fail=5 
+1920x1080_c12_b2_h2_n40_o20_crf16_s0     double-h264-vp9-720    ok=True ber=8.25e-04 byte_er=6.49e-03 cw_fail=12 
+1920x1080_c12_b2_h2_n48_o15_crf16_s0     geom-h264-1080         ok=True ber=3.01e-03 byte_er=2.27e-02 cw_fail=76 
+1920x1080_c12_b2_h2_n48_o15_crf16_s0     yt2p-h264-1080         ok=True ber=1.68e-03 byte_er=1.26e-02 cw_fail=12 
+1920x1080_c12_b2_h2_n48_o15_crf16_s0     yt-h264-1080           ok=True ber=1.27e-04 byte_er=1.01e-03 cw_fail=0 
+1920x1080_c12_b2_h2_n48_o15_crf16_s0     pad-vp9-720            ok=True ber=1.05e-03 byte_er=8.32e-03 cw_fail=0 
+1920x1080_c12_b2_h2_n48_o15_crf16_s0     double-h264-vp9-720    ok=True ber=8.24e-04 byte_er=6.54e-03 cw_fail=0 

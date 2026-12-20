@@ -1,0 +1,140 @@
+1920x1080_c4_b1_h2_n32_o10_crf16_s0      yt-av1-720             ok=True ber=4.33e-04 byte_er=3.45e-03 cw_fail=0 
+1920x1080_c4_b1_h2_n32_o10_crf16_s2      yt-av1-720             ok=True ber=4.13e-03 byte_er=3.24e-02 cw_fail=28 
+1920x1080_c4_b1_h2_n32_o10_crf16_s3      yt-h264-720            ok=False ber=2.47e-01 byte_er=8.49e-01 cw_fail=700 600 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s0      yt-h264-720            ok=False ber=1.92e-01 byte_er=7.62e-01 cw_fail=650 600 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s2      yt-h264-720            ok=False ber=2.27e-01 byte_er=8.43e-01 cw_fail=700 600 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=1.67e-01 byte_er=4.38e-01 cw_fail=529 429 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=1.54e-01 byte_er=5.85e-01 cw_fail=700 600 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=1.90e-01 byte_er=5.64e-01 cw_fail=700 600 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s3      yt-av1-720             ok=False ber=6.47e-03 byte_er=4.97e-02 cw_fail=287 251 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s0      yt-h264-720            ok=False ber=9.65e-02 byte_er=4.70e-01 cw_fail=655 555 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s2      yt-vp9-720             ok=False ber=5.20e-03 byte_er=4.07e-02 cw_fail=102 57 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=2.06e-03 byte_er=1.64e-02 cw_fail=0 
+1920x1080_c4_b1_h3_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=7.34e-02 byte_er=2.43e-01 cw_fail=478 385 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s0      yt-av1-720             ok=True ber=1.24e-04 byte_er=9.94e-04 cw_fail=0 
+1920x1080_c4_b1_h3_n32_o10_crf16_s2      yt-h264-720            ok=False ber=1.10e-01 byte_er=5.26e-01 cw_fail=700 600 payload segments unrecoverable
+1920x1080_c4_b1_h2_n32_o10_crf16_s3      yt-vp9-720             ok=False ber=7.34e-03 byte_er=5.68e-02 cw_fail=363 339 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s2      yt-av1-720             ok=True ber=1.49e-03 byte_er=1.17e-02 cw_fail=1 
+1920x1080_c4_b1_h3_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=8.91e-02 byte_er=3.54e-01 cw_fail=596 496 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s3      yt-h264-720            ok=False ber=9.79e-02 byte_er=4.89e-01 cw_fail=698 598 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s3      yt-av1-720             ok=False ber=2.57e-03 byte_er=2.00e-02 cw_fail=77 33 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=1.14e-03 byte_er=9.04e-03 cw_fail=0 
+1920x1080_c4_b1_h3_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=5.28e-02 byte_er=2.52e-01 cw_fail=356 268 payload segments unrecoverable
+1920x1080_c4_b1_h3_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=2.15e-03 byte_er=1.70e-02 cw_fail=21 
+1920x1080_c4_b1_h4_n32_o10_crf16_s0      yt-h264-720            ok=False ber=5.63e-02 byte_er=3.12e-01 cw_fail=517 417 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s0      yt-h264-1080           ok=True ber=3.73e-04 byte_er=2.21e-03 cw_fail=0 
+1920x1080_c4_b1_h4_n32_o10_crf16_s0      yt-av1-720             ok=True ber=6.98e-06 byte_er=5.58e-05 cw_fail=0 
+1920x1080_c4_b1_h3_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=1.53e-03 byte_er=1.20e-02 cw_fail=62 
+1920x1080_c4_b1_h4_n32_o10_crf16_s2      yt-h264-720            ok=False ber=1.03e-01 byte_er=4.52e-01 cw_fail=637 537 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s2      yt-av1-720             ok=True ber=5.34e-04 byte_er=4.27e-03 cw_fail=0 
+1920x1080_c4_b1_h4_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=2.94e-02 byte_er=1.83e-01 cw_fail=400 300 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s3      yt-h264-720            ok=False ber=6.34e-02 byte_er=3.28e-01 cw_fail=651 551 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=1.48e-02 byte_er=9.93e-02 cw_fail=312 262 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s3      yt-av1-720             ok=True ber=1.14e-03 byte_er=9.08e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16_s0      yt-h264-720            ok=False ber=1.34e-01 byte_er=6.00e-01 cw_fail=403 372 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=6.79e-04 byte_er=5.36e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16_s0      yt-av1-720             ok=True ber=6.58e-06 byte_er=5.26e-05 cw_fail=0 
+1920x1080_c4_b1_h4_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=1.03e-03 byte_er=8.18e-03 cw_fail=1 
+1920x1080_c5_b1_h2_n32_o10_crf16_s2      yt-h264-720            ok=False ber=1.44e-01 byte_er=6.96e-01 cw_fail=372 372 payload segments unrecoverable
+1920x1080_c5_b1_h2_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=1.60e-01 byte_er=4.48e-01 cw_fail=434 372 payload segments unrecoverable
+1920x1080_c4_b1_h4_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=2.09e-04 byte_er=1.67e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16_s2      yt-av1-720             ok=True ber=1.03e-04 byte_er=8.24e-04 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=1.89e-01 byte_er=4.80e-01 cw_fail=427 365 payload segments unrecoverable
+1920x1080_c5_b1_h2_n32_o10_crf16_s3      yt-h264-720            ok=False ber=1.55e-01 byte_er=5.96e-01 cw_fail=434 372 payload segments unrecoverable
+1920x1080_c5_b1_h2_n32_o10_crf16_s3      yt-av1-720             ok=True ber=1.50e-04 byte_er=1.19e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=1.39e-01 byte_er=3.96e-01 cw_fail=396 334 payload segments unrecoverable
+1920x1080_c5_b1_h2_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=3.83e-04 byte_er=3.06e-03 cw_fail=0 
+1920x1080_c5_b1_h3_n32_o10_crf16_s0      yt-h264-720            ok=False ber=7.17e-02 byte_er=3.11e-01 cw_fail=305 243 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s0      yt-av1-720             ok=True ber=2.19e-06 byte_er=1.75e-05 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=4.87e-04 byte_er=3.87e-03 cw_fail=0 
+1920x1080_c5_b1_h3_n32_o10_crf16_s2      yt-h264-720            ok=False ber=7.97e-02 byte_er=3.48e-01 cw_fail=351 289 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=4.45e-02 byte_er=1.88e-01 cw_fail=362 302 payload segments unrecoverable
+1920x1080_c5_b1_h2_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=3.26e-04 byte_er=2.60e-03 cw_fail=0 
+1920x1080_c5_b1_h3_n32_o10_crf16_s2      yt-av1-720             ok=True ber=1.97e-05 byte_er=1.58e-04 cw_fail=0 
+1920x1080_c5_b1_h3_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=4.90e-02 byte_er=2.23e-01 cw_fail=337 281 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s3      yt-h264-720            ok=False ber=5.38e-02 byte_er=3.08e-01 cw_fail=334 272 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=2.21e-04 byte_er=1.77e-03 cw_fail=0 
+1920x1080_c5_b1_h3_n32_o10_crf16_s3      yt-av1-720             ok=True ber=8.77e-05 byte_er=7.02e-04 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s0      yt-h264-720            ok=False ber=2.48e-02 byte_er=1.55e-01 cw_fail=128 95 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=2.52e-02 byte_er=1.48e-01 cw_fail=296 234 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=1.79e-04 byte_er=1.43e-03 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=9.66e-03 byte_er=7.25e-02 cw_fail=276 245 payload segments unrecoverable
+1920x1080_c5_b1_h3_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=7.23e-05 byte_er=5.79e-04 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s2      yt-h264-720            ok=False ber=2.83e-02 byte_er=1.72e-01 cw_fail=134 100 payload segments unrecoverable
+1920x1080_c5_b1_h4_n32_o10_crf16_s0      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s3      yt-h264-720            ok=False ber=1.65e-02 byte_er=1.09e-01 cw_fail=124 93 payload segments unrecoverable
+1920x1080_c5_b1_h4_n32_o10_crf16_s2      yt-av1-720             ok=True ber=5.48e-06 byte_er=4.38e-05 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=5.78e-03 byte_er=4.36e-02 cw_fail=140 140 payload segments unrecoverable
+1920x1080_c5_b1_h4_n32_o10_crf16_s3      yt-av1-720             ok=True ber=8.77e-06 byte_er=7.02e-05 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16_s0      yt-h264-720            ok=False ber=2.16e-01 byte_er=5.27e-01 cw_fail=276 232 payload segments unrecoverable
+1920x1080_c5_b1_h4_n32_o10_crf16_s3      yt-h264-1080           ok=True ber=2.09e-03 byte_er=1.65e-02 cw_fail=1 
+1920x1080_c6_b1_h2_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=1.39e-01 byte_er=3.77e-01 cw_fail=186 170 payload segments unrecoverable
+1920x1080_c5_b1_h4_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=2.19e-06 byte_er=1.75e-05 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=6.36e-05 byte_er=5.09e-04 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16_s0      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16_s2      yt-h264-720            ok=False ber=1.79e-01 byte_er=5.30e-01 cw_fail=287 243 payload segments unrecoverable
+1920x1080_c6_b1_h2_n32_o10_crf16_s2      yt-av1-720             ok=True ber=7.88e-06 byte_er=6.31e-05 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=1.66e-01 byte_er=4.50e-01 cw_fail=223 196 payload segments unrecoverable
+1920x1080_c6_b1_h2_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16_s3      yt-h264-720            ok=False ber=1.44e-01 byte_er=4.84e-01 cw_fail=242 198 payload segments unrecoverable
+1920x1080_c6_b1_h2_n32_o10_crf16_s3      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s0      yt-h264-720            ok=True ber=2.01e-03 byte_er=1.51e-02 cw_fail=3 
+1920x1080_c6_b1_h2_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=1.36e-01 byte_er=4.53e-01 cw_fail=213 187 payload segments unrecoverable
+1920x1080_c6_b1_h2_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=1.26e-05 byte_er=1.01e-04 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=3.48e-03 byte_er=2.38e-02 cw_fail=53 18 payload segments unrecoverable
+1920x1080_c6_b1_h3_n32_o10_crf16_s0      yt-av1-720             ok=True ber=1.58e-06 byte_er=1.26e-05 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s2      yt-h264-720            ok=False ber=7.36e-03 byte_er=5.40e-02 cw_fail=123 79 payload segments unrecoverable
+1920x1080_c6_b1_h2_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=1.26e-05 byte_er=1.01e-04 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s2      yt-h264-1080           ok=False ber=8.86e-03 byte_er=6.25e-02 cw_fail=88 75 payload segments unrecoverable
+1920x1080_c6_b1_h3_n32_o10_crf16_s2      yt-av1-720             ok=True ber=1.58e-06 byte_er=1.26e-05 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s3      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s3      yt-h264-720            ok=False ber=2.55e-02 byte_er=1.51e-01 cw_fail=158 114 payload segments unrecoverable
+1920x1080_c6_b1_h3_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s0      yt-h264-720            ok=True ber=4.73e-06 byte_er=3.78e-05 cw_fail=0 
+1920x1080_c6_b1_h3_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=5.49e-03 byte_er=4.10e-02 cw_fail=57 30 payload segments unrecoverable
+1920x1080_c6_b1_h3_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s0      yt-h264-1080           ok=True ber=7.88e-06 byte_er=6.31e-05 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s0      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s2      yt-h264-720            ok=True ber=8.67e-05 byte_er=6.94e-04 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s2      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s3      yt-h264-720            ok=True ber=6.53e-04 byte_er=5.15e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s2      yt-h264-1080           ok=True ber=4.97e-04 byte_er=3.91e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s3      yt-av1-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b2_h2_n32_o10_crf16_s0      yt-h264-720            ok=False ber=2.24e-01 byte_er=7.95e-01 cw_fail=616 528 payload segments unrecoverable
+1920x1080_c6_b1_h4_n32_o10_crf16_s2      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s3      yt-h264-1080           ok=True ber=1.73e-04 byte_er=1.38e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b2_h2_n32_o10_crf16_s0      yt-av1-720             ok=False ber=3.45e-02 byte_er=2.44e-01 cw_fail=533 445 payload segments unrecoverable
+1920x1080_c6_b2_h2_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=1.93e-01 byte_er=6.99e-01 cw_fail=616 528 payload segments unrecoverable
+1920x1080_c6_b2_h2_n32_o10_crf16_s3      yt-av1-720             ok=False ber=4.12e-02 byte_er=2.82e-01 cw_fail=585 497 payload segments unrecoverable
+1920x1080_c6_b2_h2_n32_o10_crf16_s3      yt-h264-720            ok=False ber=2.13e-01 byte_er=8.16e-01 cw_fail=616 528 payload segments unrecoverable
+1920x1080_c6_b1_h4_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c6_b2_h4_n32_o10_crf16_s0      yt-h264-720            ok=False ber=5.16e-02 byte_er=3.42e-01 cw_fail=616 528 payload segments unrecoverable
+1920x1080_c6_b2_h2_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=1.84e-01 byte_er=7.52e-01 cw_fail=616 528 payload segments unrecoverable
+1920x1080_c6_b2_h4_n32_o10_crf16_s0      yt-h264-1080           ok=False ber=2.43e-02 byte_er=1.66e-01 cw_fail=437 371 payload segments unrecoverable
+1920x1080_c6_b2_h2_n32_o10_crf16_s0      yt-vp9-720             ok=False ber=3.92e-02 byte_er=2.73e-01 cw_fail=592 515 payload segments unrecoverable
+1920x1080_c6_b2_h4_n32_o10_crf16_s0      yt-av1-720             ok=False ber=1.42e-02 byte_er=1.06e-01 cw_fail=405 361 payload segments unrecoverable
+1920x1080_c6_b2_h2_n32_o10_crf16_s3      yt-vp9-720             ok=False ber=5.03e-02 byte_er=3.35e-01 cw_fail=550 489 payload segments unrecoverable
+1920x1080_c6_b2_h4_n32_o10_crf16_s3      yt-av1-720             ok=False ber=1.18e-02 byte_er=8.93e-02 cw_fail=437 393 payload segments unrecoverable
+1920x1080_c6_b2_h4_n32_o10_crf16_s3      yt-h264-720            ok=False ber=6.03e-02 byte_er=3.51e-01 cw_fail=584 496 payload segments unrecoverable
+1920x1080_c8_b2_h2_n32_o10_crf16_s0      yt-h264-1080           ok=True ber=1.38e-03 byte_er=1.07e-02 cw_fail=0 
+1920x1080_c6_b2_h4_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=8.14e-04 byte_er=6.46e-03 cw_fail=0 
+1920x1080_c6_b2_h4_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=3.49e-02 byte_er=2.40e-01 cw_fail=487 430 payload segments unrecoverable
+1920x1080_c8_b2_h2_n32_o10_crf16_s0      yt-av1-720             ok=False ber=8.27e-03 byte_er=6.38e-02 cw_fail=217 195 payload segments unrecoverable
+1920x1080_c8_b2_h2_n32_o10_crf16_s0      yt-h264-720            ok=False ber=1.59e-01 byte_er=6.95e-01 cw_fail=350 300 payload segments unrecoverable
+1920x1080_c6_b2_h4_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=7.47e-04 byte_er=5.93e-03 cw_fail=0 
+1920x1080_c8_b2_h2_n32_o10_crf16_s3      yt-h264-720            ok=False ber=1.40e-01 byte_er=6.73e-01 cw_fail=350 300 payload segments unrecoverable
+1920x1080_c8_b2_h2_n32_o10_crf16_s3      yt-av1-720             ok=False ber=1.02e-02 byte_er=7.80e-02 cw_fail=243 218 payload segments unrecoverable
+1920x1080_c8_b2_h2_n32_o10_crf16_s3      yt-h264-1080           ok=False ber=2.09e-02 byte_er=1.50e-01 cw_fail=299 250 payload segments unrecoverable
+1920x1080_c8_b2_h4_n32_o10_crf16_s0      yt-h264-720            ok=False ber=2.86e-02 byte_er=1.98e-01 cw_fail=250 225 payload segments unrecoverable
+1920x1080_c8_b2_h4_n32_o10_crf16_s0      yt-av1-720             ok=True ber=2.20e-03 byte_er=1.74e-02 cw_fail=2 
+1920x1080_c8_b2_h2_n32_o10_crf16_s0      yt-vp9-720             ok=False ber=1.17e-02 byte_er=8.93e-02 cw_fail=275 250 payload segments unrecoverable
+1920x1080_c8_b2_h4_n32_o10_crf16_s0      yt-h264-1080           ok=True ber=0.00e+00 byte_er=0.00e+00 cw_fail=0 
+1920x1080_c8_b2_h2_n32_o10_crf16_s3      yt-vp9-720             ok=False ber=1.38e-02 byte_er=1.04e-01 cw_fail=275 250 payload segments unrecoverable
+1920x1080_c8_b2_h4_n32_o10_crf16_s3      yt-h264-720            ok=False ber=1.91e-02 byte_er=1.36e-01 cw_fail=245 220 payload segments unrecoverable
+1920x1080_c8_b2_h4_n32_o10_crf16_s3      yt-av1-720             ok=True ber=2.74e-03 byte_er=2.14e-02 cw_fail=11 
+1920x1080_c8_b2_h4_n32_o10_crf16_s0      yt-vp9-720             ok=True ber=5.59e-06 byte_er=4.48e-05 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16_s3      yt-h264-1080           ok=True ber=3.61e-04 byte_er=2.89e-03 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16_s3      yt-vp9-720             ok=True ber=5.59e-06 byte_er=4.48e-05 cw_fail=0 

@@ -1,0 +1,1200 @@
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 1500 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v2.3.0
+Svt[info]: SVT [build]  :	GCC 15.2.0	 64 bit
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 5
+Svt[info]: Number of PPCS 93
+Svt[info]: [asm level on system : up to avx2]
+Svt[info]: [asm level selected : up to avx2]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1280 / 720 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 150 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 800 
+Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+Svt[info]: -------------------------------------------
+1920x1080_c3_b1_h1_n32_o10_crf16         yt-av1-720             ok=False ber=1.19e-02 byte_er=8.74e-02 cw_fail=0 container: container magic not found
+1920x1080_c3_b1_h2_n32_o10_crf16         yt-av1-1080            ok=True ber=2.12e-03 byte_er=1.37e-02 cw_fail=0 
+1920x1080_c3_b1_h1_n32_o10_crf16         yt-av1-1080            ok=True ber=2.14e-03 byte_er=1.31e-02 cw_fail=0 
+1920x1080_c3_b1_h2_n32_o10_crf16         yt-h264-720            ok=False ber=2.92e-01 byte_er=9.19e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b1_h1_n32_o10_crf16         yt-h264-720            ok=False ber=3.27e-01 byte_er=9.55e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b1_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=2.04e-01 byte_er=7.64e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b1_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=3.57e-01 byte_er=9.69e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b1_h2_n32_o10_crf16         yt-av1-720             ok=False ber=7.67e-03 byte_er=5.72e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c3_b1_h1_n32_o10_crf16         yt-vp9-720             ok=False ber=9.61e-03 byte_er=7.22e-02 cw_fail=0 container: container magic not found
+1920x1080_c3_b1_h4_n32_o10_crf16         yt-av1-1080            ok=True ber=8.19e-04 byte_er=4.47e-03 cw_fail=0 
+1920x1080_c3_b1_h4_n32_o10_crf16         yt-h264-720            ok=False ber=2.06e-01 byte_er=7.54e-01 cw_fail=0 container: container header CRC mismatch
+1920x1080_c3_b1_h4_n32_o10_crf16         yt-h264-1080           ok=False ber=1.24e-01 byte_er=6.04e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c3_b1_h4_n32_o10_crf16         yt-av1-720             ok=True ber=9.97e-04 byte_er=6.05e-03 cw_fail=0 
+1920x1080_c3_b1_h2_n32_o10_crf16         yt-vp9-720             ok=False ber=1.01e-02 byte_er=7.55e-02 cw_fail=0 container: container header CRC mismatch
+1920x1080_c4_b1_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=1.58e-01 byte_er=6.64e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b1_h1_n32_o10_crf16         yt-h264-720            ok=False ber=2.92e-01 byte_er=9.35e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b1_h1_n32_o10_crf16         yt-av1-1080            ok=True ber=8.47e-04 byte_er=2.86e-03 cw_fail=0 
+1920x1080_c3_b1_h1_n32_o10_crf16         yt-vp9-1080            ok=False ber=4.53e-03 byte_er=3.35e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c4_b1_h1_n32_o10_crf16         yt-av1-720             ok=True ber=1.22e-03 byte_er=6.73e-03 cw_fail=0 
+1920x1080_c3_b1_h4_n32_o10_crf16         yt-vp9-720             ok=False ber=4.13e-03 byte_er=2.97e-02 cw_fail=0 container: container header CRC mismatch
+1920x1080_c3_b1_h2_n32_o10_crf16         yt-vp9-1080            ok=False ber=4.60e-03 byte_er=3.40e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c4_b1_h2_n32_o10_crf16         yt-av1-720             ok=True ber=9.96e-04 byte_er=4.43e-03 cw_fail=0 
+1920x1080_c4_b1_h2_n32_o10_crf16         yt-av1-1080            ok=True ber=7.72e-04 byte_er=2.25e-03 cw_fail=0 
+1920x1080_c4_b1_h2_n32_o10_crf16         yt-h264-720            ok=False ber=1.89e-01 byte_er=7.62e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b1_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=1.65e-01 byte_er=4.26e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c4_b1_h1_n32_o10_crf16         yt-vp9-720             ok=True ber=3.28e-03 byte_er=2.25e-02 cw_fail=0 
+1920x1080_c4_b1_h4_n32_o10_crf16         yt-h264-720            ok=False ber=6.04e-02 byte_er=3.31e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c4_b1_h4_n32_o10_crf16         yt-h264-1080           ok=True ber=6.03e-04 byte_er=1.27e-03 cw_fail=0 
+1920x1080_c4_b1_h2_n32_o10_crf16         yt-vp9-720             ok=True ber=2.62e-03 byte_er=1.73e-02 cw_fail=0 
+1920x1080_c4_b1_h1_n32_o10_crf16         yt-vp9-1080            ok=True ber=5.67e-04 byte_er=1.16e-03 cw_fail=0 
+1920x1080_c4_b1_h4_n32_o10_crf16         yt-av1-1080            ok=True ber=6.33e-04 byte_er=1.53e-03 cw_fail=0 
+1920x1080_c3_b1_h4_n32_o10_crf16         yt-vp9-1080            ok=False ber=2.13e-03 byte_er=1.46e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c4_b1_h4_n32_o10_crf16         yt-av1-720             ok=True ber=5.69e-04 byte_er=1.18e-03 cw_fail=0 
+1920x1080_c5_b1_h1_n32_o10_crf16         yt-av1-1080            ok=True ber=9.62e-04 byte_er=1.91e-03 cw_fail=0 
+1920x1080_c5_b1_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=1.08e-01 byte_er=5.13e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b1_h1_n32_o10_crf16         yt-av1-720             ok=True ber=9.69e-04 byte_er=2.10e-03 cw_fail=0 
+1920x1080_c4_b1_h2_n32_o10_crf16         yt-vp9-1080            ok=True ber=5.83e-04 byte_er=1.18e-03 cw_fail=0 
+1920x1080_c5_b1_h1_n32_o10_crf16         yt-h264-720            ok=False ber=2.29e-01 byte_er=8.63e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b1_h4_n32_o10_crf16         yt-vp9-720             ok=True ber=1.23e-03 byte_er=6.18e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16         yt-av1-720             ok=True ber=9.46e-04 byte_er=1.89e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16         yt-h264-720            ok=False ber=1.64e-01 byte_er=6.39e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b1_h2_n32_o10_crf16         yt-av1-1080            ok=True ber=9.11e-04 byte_er=1.87e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=2.21e-01 byte_er=5.06e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b1_h1_n32_o10_crf16         yt-vp9-720             ok=True ber=1.28e-03 byte_er=5.00e-03 cw_fail=0 
+1920x1080_c4_b1_h4_n32_o10_crf16         yt-vp9-1080            ok=True ber=5.94e-04 byte_er=1.17e-03 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16         yt-h264-1080           ok=False ber=1.13e-02 byte_er=7.82e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c5_b1_h4_n32_o10_crf16         yt-h264-720            ok=False ber=2.51e-02 byte_er=1.54e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c5_b1_h4_n32_o10_crf16         yt-av1-1080            ok=True ber=9.33e-04 byte_er=1.85e-03 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16         yt-av1-720             ok=True ber=8.88e-04 byte_er=1.84e-03 cw_fail=0 
+1920x1080_c6_b1_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=3.32e-01 byte_er=7.21e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b1_h2_n32_o10_crf16         yt-vp9-720             ok=True ber=1.28e-03 byte_er=4.59e-03 cw_fail=0 
+1920x1080_c5_b1_h1_n32_o10_crf16         yt-vp9-1080            ok=True ber=8.59e-04 byte_er=1.79e-03 cw_fail=0 
+1920x1080_c6_b1_h1_n32_o10_crf16         yt-av1-1080            ok=True ber=1.36e-03 byte_er=2.69e-03 cw_fail=0 
+1920x1080_c6_b1_h1_n32_o10_crf16         yt-h264-720            ok=False ber=2.76e-01 byte_er=6.83e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b1_h1_n32_o10_crf16         yt-av1-720             ok=True ber=1.35e-03 byte_er=2.62e-03 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16         yt-vp9-720             ok=True ber=9.99e-04 byte_er=2.56e-03 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16         yt-av1-1080            ok=True ber=1.38e-03 byte_er=2.70e-03 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16         yt-h264-720            ok=True ber=1.41e-03 byte_er=3.09e-03 cw_fail=0 
+1920x1080_c5_b1_h2_n32_o10_crf16         yt-vp9-1080            ok=True ber=8.92e-04 byte_er=1.84e-03 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=1.45e-01 byte_er=4.28e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b1_h1_n32_o10_crf16         yt-vp9-720             ok=True ber=1.33e-03 byte_er=2.61e-03 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16         yt-av1-720             ok=True ber=1.28e-03 byte_er=2.65e-03 cw_fail=0 
+1920x1080_c6_b1_h2_n32_o10_crf16         yt-vp9-720             ok=True ber=1.34e-03 byte_er=2.61e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16         yt-h264-720            ok=True ber=1.30e-03 byte_er=2.65e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16         yt-h264-1080           ok=True ber=1.33e-03 byte_er=2.65e-03 cw_fail=0 
+1920x1080_c6_b1_h1_n32_o10_crf16         yt-vp9-1080            ok=True ber=1.39e-03 byte_er=2.80e-03 cw_fail=0 
+1920x1080_c5_b1_h4_n32_o10_crf16         yt-vp9-1080            ok=True ber=9.56e-04 byte_er=1.84e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16         yt-av1-720             ok=True ber=1.35e-03 byte_er=2.65e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16         yt-av1-1080            ok=True ber=1.30e-03 byte_er=2.67e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16         yt-vp9-720             ok=True ber=1.28e-03 byte_er=2.65e-03 cw_fail=0 
+1920x1080_c8_b1_h1_n32_o10_crf16         yt-h264-720            ok=False ber=7.55e-02 byte_er=2.51e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b1_h2_n32_o10_crf16         yt-vp9-1080            ok=True ber=1.27e-03 byte_er=2.67e-03 cw_fail=0 
+1920x1080_c8_b1_h1_n32_o10_crf16         yt-h264-1080           ok=True ber=2.44e-03 byte_er=4.79e-03 cw_fail=0 
+1920x1080_c8_b1_h1_n32_o10_crf16         yt-av1-720             ok=True ber=2.54e-03 byte_er=4.63e-03 cw_fail=0 
+1920x1080_c8_b1_h1_n32_o10_crf16         yt-av1-1080            ok=True ber=2.41e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h2_n32_o10_crf16         yt-h264-1080           ok=True ber=2.37e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h2_n32_o10_crf16         yt-av1-720             ok=True ber=2.31e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h2_n32_o10_crf16         yt-h264-720            ok=False ber=7.17e-02 byte_er=2.91e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c8_b1_h2_n32_o10_crf16         yt-av1-1080            ok=True ber=2.41e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h4_n32_o10_crf16         yt-h264-1080           ok=True ber=2.38e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h1_n32_o10_crf16         yt-vp9-720             ok=True ber=2.30e-03 byte_er=4.63e-03 cw_fail=0 
+1920x1080_c8_b1_h1_n32_o10_crf16         yt-vp9-1080            ok=True ber=2.30e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c6_b1_h4_n32_o10_crf16         yt-vp9-1080            ok=True ber=1.28e-03 byte_er=2.65e-03 cw_fail=0 
+1920x1080_c8_b1_h2_n32_o10_crf16         yt-vp9-720             ok=True ber=2.41e-03 byte_er=4.56e-03 cw_fail=0 
+1920x1080_c8_b1_h4_n32_o10_crf16         yt-h264-720            ok=True ber=2.34e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h2_n32_o10_crf16         yt-vp9-1080            ok=True ber=2.36e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h4_n32_o10_crf16         yt-av1-1080            ok=True ber=2.36e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h4_n32_o10_crf16         yt-av1-720             ok=True ber=2.36e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c8_b1_h4_n32_o10_crf16         yt-vp9-720             ok=True ber=2.32e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c3_b2_h1_n32_o10_crf16         yt-h264-720            ok=False ber=4.30e-01 byte_er=9.88e-01 cw_fail=0 container: container magic not found
+1920x1080_c8_b1_h4_n32_o10_crf16         yt-vp9-1080            ok=True ber=2.48e-03 byte_er=4.70e-03 cw_fail=0 
+1920x1080_c3_b2_h1_n32_o10_crf16         yt-av1-1080            ok=False ber=9.58e-02 byte_er=5.63e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=4.00e-01 byte_er=9.83e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h1_n32_o10_crf16         yt-av1-720             ok=False ber=1.96e-01 byte_er=8.32e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=3.46e-01 byte_er=9.60e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h2_n32_o10_crf16         yt-av1-1080            ok=False ber=9.05e-02 byte_er=5.39e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h2_n32_o10_crf16         yt-h264-720            ok=False ber=3.65e-01 byte_er=9.64e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h1_n32_o10_crf16         yt-vp9-720             ok=False ber=1.74e-01 byte_er=7.92e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h2_n32_o10_crf16         yt-av1-720             ok=False ber=1.76e-01 byte_er=7.93e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h4_n32_o10_crf16         yt-h264-1080           ok=False ber=2.36e-01 byte_er=8.68e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h4_n32_o10_crf16         yt-h264-720            ok=False ber=2.84e-01 byte_er=9.12e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h4_n32_o10_crf16         yt-av1-1080            ok=False ber=6.17e-02 byte_er=3.99e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h2_n32_o10_crf16         yt-vp9-720             ok=False ber=1.71e-01 byte_er=7.78e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=2.99e-01 byte_er=9.44e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h1_n32_o10_crf16         yt-vp9-1080            ok=False ber=1.07e-01 byte_er=6.08e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h4_n32_o10_crf16         yt-av1-720             ok=False ber=1.08e-01 byte_er=5.87e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h1_n32_o10_crf16         yt-av1-1080            ok=False ber=4.41e-02 byte_er=2.95e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h2_n32_o10_crf16         yt-vp9-1080            ok=False ber=1.02e-01 byte_er=5.82e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h1_n32_o10_crf16         yt-av1-720             ok=False ber=1.12e-01 byte_er=6.24e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h1_n32_o10_crf16         yt-h264-720            ok=False ber=3.80e-01 byte_er=9.78e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h4_n32_o10_crf16         yt-vp9-720             ok=False ber=1.16e-01 byte_er=5.74e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=2.59e-01 byte_er=7.98e-01 cw_fail=0 container: container magic not found
+1920x1080_c3_b2_h4_n32_o10_crf16         yt-vp9-1080            ok=False ber=6.81e-02 byte_er=4.16e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h2_n32_o10_crf16         yt-av1-1080            ok=False ber=3.86e-02 byte_er=2.63e-01 cw_fail=0 container: container header CRC mismatch
+1920x1080_c4_b2_h2_n32_o10_crf16         yt-h264-720            ok=False ber=3.20e-01 byte_er=9.42e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h2_n32_o10_crf16         yt-av1-720             ok=False ber=9.77e-02 byte_er=5.65e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h1_n32_o10_crf16         yt-vp9-720             ok=False ber=1.00e-01 byte_er=5.81e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h1_n32_o10_crf16         yt-vp9-1080            ok=False ber=3.17e-02 byte_er=2.31e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h4_n32_o10_crf16         yt-h264-1080           ok=False ber=5.54e-02 byte_er=3.69e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h4_n32_o10_crf16         yt-av1-1080            ok=False ber=1.68e-02 byte_er=1.21e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c4_b2_h4_n32_o10_crf16         yt-h264-720            ok=False ber=1.75e-01 byte_er=7.42e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h4_n32_o10_crf16         yt-av1-720             ok=False ber=4.53e-02 byte_er=3.03e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h2_n32_o10_crf16         yt-vp9-720             ok=False ber=9.93e-02 byte_er=5.67e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=2.47e-01 byte_er=9.05e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h2_n32_o10_crf16         yt-vp9-1080            ok=False ber=3.42e-02 byte_er=2.44e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h1_n32_o10_crf16         yt-av1-1080            ok=False ber=1.79e-02 byte_er=1.31e-01 cw_fail=0 container: container header CRC mismatch
+1920x1080_c4_b2_h4_n32_o10_crf16         yt-vp9-720             ok=False ber=2.63e-02 byte_er=1.80e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h1_n32_o10_crf16         yt-av1-720             ok=False ber=6.65e-02 byte_er=4.26e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h1_n32_o10_crf16         yt-h264-720            ok=False ber=3.39e-01 byte_er=9.65e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h2_n32_o10_crf16         yt-h264-720            ok=False ber=2.54e-01 byte_er=8.59e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h2_n32_o10_crf16         yt-av1-1080            ok=False ber=1.51e-02 byte_er=1.11e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c5_b2_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=2.48e-01 byte_er=8.38e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h2_n32_o10_crf16         yt-av1-720             ok=False ber=5.58e-02 byte_er=3.68e-01 cw_fail=0 container: container magic not found
+1920x1080_c4_b2_h4_n32_o10_crf16         yt-vp9-1080            ok=False ber=6.13e-03 byte_er=4.59e-02 cw_fail=0 container: container header CRC mismatch
+1920x1080_c5_b2_h4_n32_o10_crf16         yt-h264-1080           ok=False ber=8.47e-02 byte_er=4.63e-01 cw_fail=0 container: container header CRC mismatch
+1920x1080_c5_b2_h4_n32_o10_crf16         yt-av1-1080            ok=False ber=4.69e-03 byte_er=3.39e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c5_b2_h1_n32_o10_crf16         yt-vp9-720             ok=False ber=6.91e-02 byte_er=4.41e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h4_n32_o10_crf16         yt-h264-720            ok=False ber=1.20e-01 byte_er=5.93e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h4_n32_o10_crf16         yt-av1-720             ok=False ber=2.55e-02 byte_er=1.80e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c5_b2_h2_n32_o10_crf16         yt-vp9-720             ok=False ber=6.29e-02 byte_er=4.03e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h1_n32_o10_crf16         yt-av1-1080            ok=False ber=1.69e-02 byte_er=1.24e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h1_n32_o10_crf16         yt-h264-720            ok=False ber=1.79e-01 byte_er=8.06e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h1_n32_o10_crf16         yt-vp9-1080            ok=False ber=2.01e-02 byte_er=1.48e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=1.76e-01 byte_er=7.74e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h1_n32_o10_crf16         yt-av1-720             ok=False ber=4.05e-02 byte_er=2.80e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h4_n32_o10_crf16         yt-vp9-720             ok=False ber=1.01e-02 byte_er=7.34e-02 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h2_n32_o10_crf16         yt-h264-720            ok=False ber=8.77e-02 byte_er=4.88e-01 cw_fail=0 container: container magic not found
+1920x1080_c5_b2_h2_n32_o10_crf16         yt-vp9-1080            ok=False ber=2.01e-02 byte_er=1.47e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h2_n32_o10_crf16         yt-h264-1080           ok=False ber=1.86e-01 byte_er=6.98e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h2_n32_o10_crf16         yt-av1-1080            ok=False ber=1.79e-02 byte_er=1.30e-01 cw_fail=0 container: container header CRC mismatch
+1920x1080_c6_b2_h1_n32_o10_crf16         yt-vp9-720             ok=False ber=2.59e-02 byte_er=1.90e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h2_n32_o10_crf16         yt-av1-720             ok=False ber=3.05e-02 byte_er=2.15e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c5_b2_h4_n32_o10_crf16         yt-vp9-1080            ok=False ber=5.71e-03 byte_er=4.08e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c6_b2_h4_n32_o10_crf16         yt-h264-720            ok=True ber=6.74e-04 byte_er=1.66e-03 cw_fail=0 
+1920x1080_c6_b2_h2_n32_o10_crf16         yt-vp9-720             ok=False ber=3.24e-02 byte_er=2.33e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h4_n32_o10_crf16         yt-h264-1080           ok=False ber=1.97e-02 byte_er=1.40e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h4_n32_o10_crf16         yt-av1-1080            ok=False ber=9.23e-03 byte_er=6.69e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c6_b2_h4_n32_o10_crf16         yt-av1-720             ok=False ber=7.90e-03 byte_er=5.62e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c8_b2_h1_n32_o10_crf16         yt-h264-1080           ok=False ber=2.16e-01 byte_er=7.07e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h1_n32_o10_crf16         yt-vp9-1080            ok=False ber=1.29e-02 byte_er=9.61e-02 cw_fail=0 container: container magic not found
+1920x1080_c8_b2_h1_n32_o10_crf16         yt-h264-720            ok=False ber=2.00e-01 byte_er=8.53e-01 cw_fail=0 container: container magic not found
+1920x1080_c6_b2_h4_n32_o10_crf16         yt-vp9-720             ok=True ber=6.50e-04 byte_er=1.47e-03 cw_fail=0 
+1920x1080_c8_b2_h1_n32_o10_crf16         yt-av1-720             ok=False ber=1.10e-02 byte_er=7.82e-02 cw_fail=0 container: container header CRC mismatch
+1920x1080_c6_b2_h2_n32_o10_crf16         yt-vp9-1080            ok=False ber=1.45e-02 byte_er=1.07e-01 cw_fail=0 container: container magic not found
+1920x1080_c8_b2_h1_n32_o10_crf16         yt-av1-1080            ok=True ber=1.88e-03 byte_er=7.92e-03 cw_fail=0 
+1920x1080_c8_b2_h2_n32_o10_crf16         yt-h264-720            ok=False ber=1.58e-01 byte_er=6.94e-01 cw_fail=0 container: container magic not found
+1920x1080_c8_b2_h2_n32_o10_crf16         yt-h264-1080           ok=True ber=2.77e-03 byte_er=1.49e-02 cw_fail=0 
+1920x1080_c8_b2_h2_n32_o10_crf16         yt-av1-720             ok=False ber=8.31e-03 byte_er=5.75e-02 cw_fail=0 SHA-256 mismatch
+1920x1080_c8_b2_h1_n32_o10_crf16         yt-vp9-720             ok=False ber=1.25e-02 byte_er=8.91e-02 cw_fail=0 container: container magic not found
+1920x1080_c8_b2_h2_n32_o10_crf16         yt-av1-1080            ok=True ber=1.19e-03 byte_er=2.35e-03 cw_fail=0 
+1920x1080_c8_b2_h1_n32_o10_crf16         yt-vp9-1080            ok=True ber=1.19e-03 byte_er=2.51e-03 cw_fail=0 
+1920x1080_c6_b2_h4_n32_o10_crf16         yt-vp9-1080            ok=True ber=8.43e-04 byte_er=2.71e-03 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16         yt-h264-1080           ok=True ber=1.16e-03 byte_er=2.35e-03 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16         yt-h264-720            ok=False ber=2.73e-02 byte_er=1.82e-01 cw_fail=0 SHA-256 mismatch
+1920x1080_c8_b2_h2_n32_o10_crf16         yt-vp9-720             ok=False ber=1.30e-02 byte_er=9.27e-02 cw_fail=0 container: container magic not found
+1920x1080_c8_b2_h2_n32_o10_crf16         yt-vp9-1080            ok=True ber=1.17e-03 byte_er=2.48e-03 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16         yt-av1-720             ok=True ber=2.92e-03 byte_er=1.64e-02 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16         yt-av1-1080            ok=True ber=1.19e-03 byte_er=2.35e-03 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16         yt-vp9-720             ok=True ber=1.22e-03 byte_er=2.41e-03 cw_fail=0 
+1920x1080_c8_b2_h4_n32_o10_crf16         yt-vp9-1080            ok=True ber=1.18e-03 byte_er=2.35e-03 cw_fail=0 
